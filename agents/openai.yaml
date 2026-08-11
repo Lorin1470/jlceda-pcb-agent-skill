@@ -1,0 +1,6 @@
+interface:
+  display_name: "JLCEDA PCB Layout Assistant"
+  short_description: "Parse and analyze JLCEDA .epro2 PCB projects"
+  default_prompt: "Use $jlc-eda-pcb to parse and analyze this JLCEDA .epro2 project."
+policy:
+  allow_implicit_invocation: true
