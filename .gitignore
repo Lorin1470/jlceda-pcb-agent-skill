@@ -9,3 +9,5 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+*.zip
+*.tar.gz
